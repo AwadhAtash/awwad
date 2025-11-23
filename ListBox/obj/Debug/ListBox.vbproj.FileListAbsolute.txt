@@ -1,0 +1,21 @@
+C:\Users\Admin\source\repos\ListBox\bin\Debug\ListBox.exe.config
+C:\Users\Admin\source\repos\ListBox\bin\Debug\ListBox.exe
+C:\Users\Admin\source\repos\ListBox\bin\Debug\ListBox.pdb
+C:\Users\Admin\source\repos\ListBox\bin\Debug\ListBox.xml
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.vbproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.Form1.resources
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.Resources.resources
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.vbproj.GenerateResource.cache
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.vbproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.exe
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.xml
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.pdb
+C:\Users\Admin\source\repos\ListBox\obj\Debug\ListBox.Form2.resources
+D:\مشاريع فيجوال بيسك\ListBox\bin\Debug\ListBox.exe.config
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.exe
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.xml
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.pdb
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.Form1.resources
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.Form2.resources
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.Resources.resources
+D:\مشاريع فيجوال بيسك\ListBox\obj\Debug\ListBox.vbproj.GenerateResource.Cache
